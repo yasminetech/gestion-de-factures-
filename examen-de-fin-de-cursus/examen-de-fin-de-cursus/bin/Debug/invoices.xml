@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfInvoice xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Invoice>
+    <Number>044</Number>
+    <Date>2026-06-12T12:40:18.1311102+01:00</Date>
+    <Amount>150</Amount>
+    <Currency>MAD</Currency>
+    <PaymentDeadline>2026-07-12T12:40:18.1311102+01:00</PaymentDeadline>
+    <PaymentMethod>Virement</PaymentMethod>
+    <Observation>hjk</Observation>
+  </Invoice>
+</ArrayOfInvoice>
